@@ -28,7 +28,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Install Android SDK
-        run: sdkmanager "platforms;android-36.1"
+        uses: android-actions/setup-android@v4
 
       - name: Build APK
         run: |
